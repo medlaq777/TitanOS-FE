@@ -1,0 +1,16 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: titanos-web:latest
+    container_name: titanos-web
+    ports:
+      - "3001:3001"
+    environment:
+      NODE_ENV: production
+      PORT: 3001
+      HOSTNAME: 0.0.0.0
+      # Set this to your backend/API host exposed to browsers.
+      NEXT_PUBLIC_API_URL: http://localhost:3000
+    restart: unless-stopped

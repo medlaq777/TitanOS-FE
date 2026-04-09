@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@config "../../tailwind.config.js";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #121318; }
+::-webkit-scrollbar-thumb { background: #ff5450; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.glass-panel { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.titanos-glow:hover { box-shadow: 0 0 20px rgba(229, 62, 62, 0.3); }
+.btn-glow:hover { box-shadow: 0 0 20px #ff545055; }
+input:focus { box-shadow: 0 4px 12px -2px rgba(255, 84, 80, 0.15); }
+.gradient-text { background: linear-gradient(135deg, #ffb3ad, #ff5450); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.neo-brutal-border-bottom { border-bottom: 1px solid rgba(170, 137, 134, 0.15); }
